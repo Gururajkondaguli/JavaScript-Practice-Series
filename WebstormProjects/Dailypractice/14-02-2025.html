@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+
+<form class="container">
+<h1 id="gururaj">Login Page</h1>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button id="button">Sign Up</button>
+
+
+</form>
+
+
+<script>
+
+document.getElementById('button').addEventListener('click', function(e) {
+    e.preventDefault();
+
+
+    let username = document.getElementById('username').value;
+    let password = document.getElementById('password').value;
+    let button = document.getElementById('button');
+
+    if (username === '' || password === '') {
+        alert('Please fill all fields');
+    } else {
+        if (username === 'user' && password === 'password') {
+            alert("Login Successfull" );
+        } else {
+            alert("Login Failed");
+        }
+    }
+});
+
+</script>
+
+</body>
+</html>

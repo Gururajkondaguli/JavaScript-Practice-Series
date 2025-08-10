@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDoList</title>
+  <style>
+    body {
+      height: 100%;
+      width: 100%;
+    }
+
+    .Container
+    {
+      height: 700px;
+      width: 1550px;
+      background-color: #d5b78b;
+      border: black 1px solid;
+      align-items: center;
+    }
+
+    .Form
+    {
+      margin-top: 100px;
+      margin-left: 100px;
+      width: 1300px;
+      height: 700px;
+    }
+
+    .inputbox
+    {
+      padding: 100px 550px;
+      border-radius: 10px;
+    }
+
+    .button
+    {
+      width:100px;
+      height: 40px;
+      background-color: #8e8ed8;
+      border: black 1px solid;
+      margin-left: 1100px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    .box
+    {
+        width: 100px;
+        height: 100px;
+        border: black 1px solid;
+        border-radius: 10px;
+    }
+
+
+
+
+
+  </style>
+</head>
+<body>
+
+<form class="Container">
+  <h1>IT Support Ticket Raising System</h1>
+  <div class="Form">
+    <input type="text" placeholder="What do you want to do?" class="inputbox">
+    <button class="button">Save</button>
+  </div>
+    <div>
+        <ul>
+             <div id="todo-list" class="box">
+
+             </div>
+        </ul>
+
+    </div>
+</form>
+
+
+<script>
+
+    let form=document.querySelector('form');
+    let inputbox=document.querySelector('input');
+    let todolist=document.getElementById('todo-list');
+
+    form.addEventListener('submit',function(e)
+    {
+        e.preventDefault();
+
+        const guru=inputbox.value.trim();
+
+        if(guru)
+        {
+            const listItem=document.createElement('li');
+            listItem.textContent=guru;
+            todolist.appendChild(listItem);
+
+            inputbox.value = '';
+        }
+
+    });
+
+
+</script>
+
+</body>
+</html>

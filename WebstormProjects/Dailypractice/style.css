@@ -1,0 +1,66 @@
+/* Center the form on the page */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Style the form container */
+.container {
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Optional: adds shadow for a 3D effect */
+}
+
+/* Style the header text */
+#gururaj {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Style the input fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Ensures padding doesn't affect the width */
+    font-size: 16px;
+}
+
+/* Focus effect on input fields */
+input:focus {
+    border-color: #4CAF50;  /* Green border when focused */
+    outline: none; /* Removes the default focus outline */
+}
+
+/* Style the submit button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Change button color on hover */
+button:hover {
+    background-color: #45a049;
+}
+
+/* Optional: Add some spacing at the bottom of the form */
+br {
+    line-height: 10px;
+}
